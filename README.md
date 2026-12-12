@@ -94,9 +94,10 @@ Clean the `configurations/` and `Formula` directories first. Then, adding a Form
 
 Done!
 
-## Brother project
+## Sibling projects
 
 - [💫 AURA - Arch User Repository Automation](https://github.com/pirafrank/aura), AUR repositories for my CLI tools
+- [🐧 Automated APT, YUM/DNF, and APK repository](https://github.com/pirafrank/packages), Automated APT, YUM/DNF, and APK repository updates and asset publishing
 
 ## License
 
