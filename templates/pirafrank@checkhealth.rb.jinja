@@ -1,0 +1,36 @@
+class Checkhealth < Formula
+  desc "Check your toolbelt, or your AI agent's sandbox, for necessary tools."
+  homepage "https://github.com/pirafrank/checkhealth"
+  license "MIT"
+  version "{{ version }}"
+
+  on_macos do
+    on_intel do
+      url "{{ macos_intel_url }}"
+      sha256 "{{ macos_intel_sha256 }}"
+    end
+    on_arm do
+      url "{{ macos_arm_url }}"
+      sha256 "{{ macos_arm_sha256 }}"
+    end
+  end
+
+  on_linux do
+    on_intel do
+      url "{{ linux_intel_url }}"
+      sha256 "{{ linux_intel_sha256 }}"
+    end
+    on_arm do
+      url "{{ linux_arm_url }}"
+      sha256 "{{ linux_arm_sha256 }}"
+    end
+  end
+
+  def install
+    bin.install "checkhealth"
+  end
+
+  test do
+    system "#{bin}/checkhealth", "--version"
+  end
+end
